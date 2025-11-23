@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.underline-hover {
+ color: white;
+}
+
+.underline-hover:hover {
+  text-shadow: 
+    0 0 30px rgba(255, 255, 255, 0.7),
+    0 0 30px rgba(255, 255, 255, 0.4);
+    filter: drop-shadow(0 0 10px #ffffff);
+}
+
+.Footer-hover{
+  color: rgb(232, 225, 225);
+}
+
+.Footer-hover:hover {
+  color: #ffffff;
+  text-shadow:
+   0 0 30px rgba(255, 255, 255, 0.7),
+   0 0 30px rgba(255, 255, 255, 0.4);
+   filter: drop-shadow(0 0 10px #ffffff);
+    
+}
