@@ -4,21 +4,6 @@ import { ChevronLeft, ChevronRight } from 'lucide-react';
 const VerticalThumbnailCarousel = ({ images = [] }) => {
   const [activeIndex, setActiveIndex] = useState(0);
 
-  const defaultImages = [
-    {
-      url: 'https://cdn.flyonui.com/fy-assets/components/carousel/image-21.png',
-      alt: 'mountain'
-    },
-    {
-      url: 'https://cdn.flyonui.com/fy-assets/components/carousel/image-14.png',
-      alt: 'sand'
-    },
-    {
-      url: 'https://cdn.flyonui.com/fy-assets/components/carousel/image-7.png',
-      alt: 'cloud'
-    }
-  ];
-
   const slides = images.length > 0 ? images : defaultImages;
 
   const goToPrevious = () => {
@@ -36,8 +21,8 @@ const VerticalThumbnailCarousel = ({ images = [] }) => {
   return (
     <div className="relative w-full">
       <div className="flex space-x-2 rounded-none gap-4">
-        <div className="flex-none">
-          <div className="h-full w-8 sm:w-[300px] flex justify-between flex-col gap-y-2 overflow-hidden">
+        <div className="hidden md:flex">
+          <div className="h-full sm:w-[300px] flex justify-between flex-col gap-y-2 overflow-hidden">
             {slides.map((image, index) => (
               <img
                 key={index}
@@ -53,7 +38,7 @@ const VerticalThumbnailCarousel = ({ images = [] }) => {
         </div>
 
         <div className="relative grow overflow-hidden rounded-2xl">
-          <div className="h-120 relative">
+          <div className="h-70 md:h-full relative">
             {slides.map((image, index) => (
               <div
                 key={index}

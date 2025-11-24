@@ -1,27 +1,49 @@
 import CardsSocial from "../components/CardsSocial";
 function Footer() {
   return (
-
-      <div className="w-full bg-black/95 text-[#EFECFF] py-8 px-4">
+    <footer className="w-full bg-black/95 text-[#EFECFF] py-8 px-4 border-t-4 border-yellow-300">
       <div className="max-w-7xl mx-auto flex flex-col lg:flex-row justify-between gap-10">
-        
         <div className="flex justify-center">
-          <img className="w-[40vw] max-w-[200px]" src="./Realmoreira.png" alt="realmoreira" />
+          <img
+            className="w-[40vw] max-w-[200px]"
+            src="./Realmoreira.png"
+            alt="realmoreira"
+          />
         </div>
 
         <div className="flex flex-col text-center lg:text-left gap-2 font-semibold">
           <p className="font-bold mb-2">LINK´S UTEIS</p>
-          <a className="underline-hover" href="#Serviços">Sobre</a>
-          <a className="underline-hover" href="#Projetos">Notícias</a>
-          <a className="underline-hover" href="#Equipe">Patrocínio</a>
-          <a className="underline-hover" href="#Sobre">Elenco</a>
-          <a className="underline-hover" href="#Contato">Loja</a>
+          <a className="underline-hover" href="#Serviços">
+            Sobre
+          </a>
+          <a className="underline-hover" href="#Projetos">
+            Notícias
+          </a>
+          <a className="underline-hover" href="#Equipe">
+            Patrocínio
+          </a>
+          <a className="underline-hover" href="#Sobre">
+            Elenco
+          </a>
+          <a className="underline-hover" href="#Contato">
+            Loja
+          </a>
         </div>
 
         <div className="flex flex-col text-center lg:text-left gap-2">
           <p className="font-bold mb-2">CANAIS OFICIAIS</p>
           <div className="flex justify-center">
-            <a href="https://www.instagram.com/real_moreira2022" target="_blanc" rel="noopener noreferrer"><img className="w-10 cursor-pointer" src="./insta.svg" alt="instagram" /></a>
+            <a
+              href="https://www.instagram.com/real_moreira2022"
+              target="_blanc"
+              rel="noopener noreferrer"
+            >
+              <img
+                className="w-10 cursor-pointer"
+                src="./insta.svg"
+                alt="instagram"
+              />
+            </a>
           </div>
         </div>
 
@@ -43,8 +65,7 @@ function Footer() {
           &copy; Real Moreira 2025 - Todos os direitos reservados.
         </p>
       </div>
-    </div>
-
+    </footer>
   );
 }
 export default Footer;

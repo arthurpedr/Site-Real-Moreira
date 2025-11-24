@@ -17,13 +17,13 @@ function Noticias() {
   ];
 
   return (
-    <div className="bg-gray-50 p-8">
+    <div className="bg-gray-50 p-5">
       <div className="max-w-7xl mx-auto">
-        <div className="flex justify-between">
-            <h1 className="text-5xl font-bold mb-6 text-gray-800">
+        <div className="flex justify-between items-center mb-4">
+            <p className="text-2xl md:text-5xl font-bold text-gray-800">
               NOTÍCIAS
-            </h1>
-            <a className="flex items-center" href="#">
+            </p>
+            <a className="flex justify-center items-center text-[10px] md:text-lg hover:text-black/70" href="#">
                 Acessar todas as publicações
                 <img src="seta.svg" alt="seta" />
             </a>

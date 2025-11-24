@@ -74,7 +74,7 @@ function Header() {
                 </a>
               </li>
               <li>
-                <a className="px-4 py-2 border rounded hover:bg-white hover:text-black transition-all duration-300" >
+                <a className="px-4 py-2 border border-white rounded hover:bg-white hover:text-black transition-all duration-300" >
                   Loja
                 </a>
               </li>
@@ -104,7 +104,7 @@ function Header() {
                   onClick={toggleMenu}
                   href="#About"
                 >
-                  About
+                  Sobre
                 </a>
               </li>
               <li>
@@ -113,7 +113,7 @@ function Header() {
                   onClick={toggleMenu}
                   href="#Serviços"
                 >
-                  Serviços
+                  Notícias
                 </a>
               </li>
               <li>
@@ -122,7 +122,7 @@ function Header() {
                   onClick={toggleMenu}
                   href="#Projetos"
                 >
-                  Projetos
+                  Patrocínio
                 </a>
               </li>
               <li>
@@ -131,7 +131,16 @@ function Header() {
                   onClick={toggleMenu}
                   href="#Contato"
                 >
-                  Contato
+                  Elenco
+                </a>
+              </li>
+              <li>
+                <a
+                  className="underline-hover"
+                  onClick={toggleMenu}
+                  href="#Contato"
+                >
+                  Loja
                 </a>
               </li>
             </ul>
