@@ -24,7 +24,7 @@ function Noticias() {
               NOTÍCIAS
             </p>
             <a className="flex justify-center items-center text-[10px] md:text-lg hover:text-black/70" href="#">
-                Acessar todas as publicações
+                Acessar todas as publicações gggg
                 <img src="seta.svg" alt="seta" />
             </a>
         </div>
