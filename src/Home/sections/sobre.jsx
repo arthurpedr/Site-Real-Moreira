@@ -1,6 +1,8 @@
 function Sobre() {
   return (
-    <div className='text-white'>
+    <div
+    id="Sobre"
+     className='text-white'>
       {/* Hero Section */}
       <div className='bg-yellow-300 min-h-100 md:h-140 flex items-center'>
         <div className='w-full'>
@@ -16,7 +18,7 @@ function Sobre() {
       </div>
 
       {/* Content Section */}
-      <div className="text-black py-6 md:py-9">
+      <div className="text-black py-6 md:py-9 bg-gray-100">
         <div className="max-w-7xl mx-auto py-5 md:py-8 px-4 sm:px-10 lg:px-0">
           <p className="mb-4 text-sm sm:text-base leading-relaxed">
             O Real Moreira é muito mais do que um time de futebol; é um símbolo de orgulho para Porteiras–CE e uma verdadeira escola de vida que transforma sonhos em realidade através do esporte. Fundado em 2022, o clube nasceu com a missão de formar não apenas atletas, mas seres humanos completos, comprometidos com disciplina, respeito e evolução contínua.
